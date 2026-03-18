@@ -494,11 +494,18 @@ footer {
   margin-bottom: 2rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
+  position: relative;
+  justify-content: center;
 }
 
 .back-btn {
-  margin-right: 2rem;
+  position: absolute;
+  left: 0;
   font-weight: 500;
+}
+
+.result-titles {
+  text-align: center;
 }
 
 .result-titles h1 {
